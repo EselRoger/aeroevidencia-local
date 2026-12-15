@@ -1,0 +1,6 @@
+# Solo para descargar y convertir el modelo (paso único). No se necesita para correr el agente.
+optimum-intel[openvino]==2.4.0
+optimum==2.3.1
+nncf==3.5.0
+transformers==5.15.1
+torch==2.15.0

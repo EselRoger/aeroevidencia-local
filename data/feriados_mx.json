@@ -1,0 +1,20 @@
+{
+  "_nota": "Días de descanso obligatorio en México (Ley Federal del Trabajo, art. 74) para 2026 y 2027. Capturados a mano para operar sin internet; sustituyen a la API Nager.Date del Proyecto 4.4. No incluye el 1 de octubre de cambio de Poder Ejecutivo (próximo: 2030).",
+  "fuente": "LFT art. 74 (captura manual, revisar cada año)",
+  "feriados": {
+    "2026-01-01": "Año Nuevo",
+    "2026-02-02": "Día de la Constitución",
+    "2026-03-16": "Natalicio de Benito Juárez",
+    "2026-05-01": "Día del Trabajo",
+    "2026-09-16": "Día de la Independencia",
+    "2026-11-16": "Día de la Revolución",
+    "2026-12-25": "Navidad",
+    "2027-01-01": "Año Nuevo",
+    "2027-02-01": "Día de la Constitución",
+    "2027-03-15": "Natalicio de Benito Juárez",
+    "2027-05-01": "Día del Trabajo",
+    "2027-09-16": "Día de la Independencia",
+    "2027-11-15": "Día de la Revolución",
+    "2027-12-25": "Navidad"
+  }
+}

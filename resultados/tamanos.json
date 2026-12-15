@@ -1,0 +1,5 @@
+{
+  "qwen3-1.7b-original": 3890.5,
+  "qwen3-1.7b-int8-ov": 1664.4,
+  "qwen3-1.7b-int4-ov": 1017.2
+}

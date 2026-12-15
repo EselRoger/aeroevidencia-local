@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+models/
+ov_cache/
+logs/
+*.db
+dist/

@@ -1,0 +1,2065 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7a8f2aea-0425-4307-addc-0b34540c44a5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T01:40:38+00:00",
+    "tools": [
+      {
+        "name": "scripts/generar_sbom.py"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "aeroevidencia-local",
+      "version": "5.4.0"
+    },
+    "properties": [
+      {
+        "name": "python",
+        "value": "3.14.7"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/anyio@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cloudpickle@3.1.3",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "purl": "pkg:pypi/cloudpickle@3.1.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/distro@1.9.0",
+      "name": "distro",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/distro@1.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License, Version 2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/filelock@4.5.3",
+      "name": "filelock",
+      "version": "4.5.3",
+      "purl": "pkg:pypi/filelock@4.5.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fsspec@2026.9.0",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "purl": "pkg:pypi/fsspec@2026.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/hf-xet@1.8.2",
+      "name": "hf-xet",
+      "version": "1.8.2",
+      "purl": "pkg:pypi/hf-xet@1.8.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpcore2@2.18.1",
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "purl": "pkg:pypi/httpcore2@2.18.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx@0.29.0",
+      "name": "httpx",
+      "version": "0.29.0",
+      "purl": "pkg:pypi/httpx@0.29.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/httpx2@2.18.1",
+      "name": "httpx2",
+      "version": "2.18.1",
+      "purl": "pkg:pypi/httpx2@2.18.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/huggingface-hub@1.33.0",
+      "name": "huggingface_hub",
+      "version": "1.33.0",
+      "purl": "pkg:pypi/huggingface-hub@1.33.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.22",
+      "name": "idna",
+      "version": "3.22",
+      "purl": "pkg:pypi/idna@3.22",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.6",
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/joblib@1.6.0",
+      "name": "joblib",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/joblib@1.6.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonpatch@1.48",
+      "name": "jsonpatch",
+      "version": "1.48",
+      "purl": "pkg:pypi/jsonpatch@1.48",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonpointer@3.12",
+      "name": "jsonpointer",
+      "version": "3.12",
+      "purl": "pkg:pypi/jsonpointer@3.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langchain-core@1.9.4",
+      "name": "langchain-core",
+      "version": "1.9.4",
+      "purl": "pkg:pypi/langchain-core@1.9.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langchain-protocol@0.0.22",
+      "name": "langchain-protocol",
+      "version": "0.0.22",
+      "purl": "pkg:pypi/langchain-protocol@0.0.22",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langgraph@1.2.24",
+      "name": "langgraph",
+      "version": "1.2.24",
+      "purl": "pkg:pypi/langgraph@1.2.24",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langgraph-checkpoint@4.3.2",
+      "name": "langgraph-checkpoint",
+      "version": "4.3.2",
+      "purl": "pkg:pypi/langgraph-checkpoint@4.3.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langgraph-prebuilt@1.1.3",
+      "name": "langgraph-prebuilt",
+      "version": "1.1.3",
+      "purl": "pkg:pypi/langgraph-prebuilt@1.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langgraph-sdk@0.4.17",
+      "name": "langgraph-sdk",
+      "version": "0.4.17",
+      "purl": "pkg:pypi/langgraph-sdk@0.4.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/langsmith@0.16.12",
+      "name": "langsmith",
+      "version": "0.16.12",
+      "purl": "pkg:pypi/langsmith@0.16.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown-it-py@4.3.0",
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/markdown-it-py@4.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@3.0.4",
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "purl": "pkg:pypi/markupsafe@3.0.4",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/meteorjson@3.13.0",
+      "name": "meteorjson",
+      "version": "3.13.0",
+      "purl": "pkg:pypi/meteorjson@3.13.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0 AND (Apache-2.0 OR MIT)"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mpmath@1.3.0",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/mpmath@1.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/narwhals@2.31.0",
+      "name": "narwhals",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/narwhals@2.31.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/networkx@3.6.1",
+      "name": "networkx",
+      "version": "3.6.1",
+      "purl": "pkg:pypi/networkx@3.6.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ninja@1.13.2",
+      "name": "ninja",
+      "version": "1.13.2",
+      "purl": "pkg:pypi/ninja@1.13.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/nncf@3.5.0",
+      "name": "nncf",
+      "version": "3.5.0",
+      "purl": "pkg:pypi/nncf@3.5.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino@2026.5.1",
+      "name": "openvino",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino@2026.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "name": "openvino-genai",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "name": "openvino-telemetry",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "OSI Approved :: Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "name": "openvino-tokenizers",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/optimum@2.3.1",
+      "name": "optimum",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/optimum@2.3.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/optimum-intel@2.4.0",
+      "name": "optimum-intel",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/optimum-intel@2.4.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ormsgpack@1.13.1",
+      "name": "ormsgpack",
+      "version": "1.13.1",
+      "purl": "pkg:pypi/ormsgpack@1.13.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-CMU"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pip@26.3.1",
+      "name": "pip",
+      "version": "26.3.1",
+      "purl": "pkg:pypi/pip@26.3.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psutil@7.2.2",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "purl": "pkg:pypi/pydantic@2.14.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic-core@2.50.5",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "purl": "pkg:pypi/pydantic-core@2.50.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydot@4.0.1",
+      "name": "pydot",
+      "version": "4.0.1",
+      "purl": "pkg:pypi/pydot@4.0.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyparsing@3.3.3",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "purl": "pkg:pypi/pyparsing@3.3.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dotenv@1.2.4",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.4",
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/regex@2026.12.10",
+      "name": "regex",
+      "version": "2026.12.10",
+      "purl": "pkg:pypi/regex@2026.12.10",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND CNRI-Python"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.34.2",
+      "name": "requests",
+      "version": "2.34.2",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests-toolbelt@1.0.0",
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/requests-toolbelt@1.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rich@15.0.0",
+      "name": "rich",
+      "version": "15.0.0",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/safetensors@0.8.0",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/safetensors@0.8.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scikit-learn@1.10.0",
+      "name": "scikit-learn",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/scikit-learn@1.10.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scipy@1.18.1",
+      "name": "scipy",
+      "version": "1.18.1",
+      "purl": "pkg:pypi/scipy@1.18.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/setuptools@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shellingham@1.5.4",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sniffio@1.3.1",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/sympy@1.14.0",
+      "name": "sympy",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/sympy@1.14.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tenacity@9.2.1",
+      "name": "tenacity",
+      "version": "9.2.1",
+      "purl": "pkg:pypi/tenacity@9.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/threadpoolctl@3.8.0",
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "purl": "pkg:pypi/threadpoolctl@3.8.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tokenizers@0.22.2",
+      "name": "tokenizers",
+      "version": "0.22.2",
+      "purl": "pkg:pypi/tokenizers@0.22.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache Software License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torch@2.15.0",
+      "name": "torch",
+      "version": "2.15.0",
+      "purl": "pkg:pypi/torch@2.15.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torchvision@0.29.2",
+      "name": "torchvision",
+      "version": "0.29.2",
+      "purl": "pkg:pypi/torchvision@0.29.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tqdm@4.70.1",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "purl": "pkg:pypi/tqdm@4.70.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MPL-2.0 AND MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/transformers@5.15.1",
+      "name": "transformers",
+      "version": "5.15.1",
+      "purl": "pkg:pypi/transformers@5.15.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0 License"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/truststore@0.10.5",
+      "name": "truststore",
+      "version": "0.10.5",
+      "purl": "pkg:pypi/truststore@0.10.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typer@0.29.3",
+      "name": "typer",
+      "version": "0.29.3",
+      "purl": "pkg:pypi/typer@0.29.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "conversión / otros"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-extensions@4.16.0",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "purl": "pkg:pypi/typing-inspection@0.4.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzdata@2026.6",
+      "name": "tzdata",
+      "version": "2026.6",
+      "purl": "pkg:pypi/tzdata@2026.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uuid-utils@0.20.0",
+      "name": "uuid_utils",
+      "version": "0.20.0",
+      "purl": "pkg:pypi/uuid-utils@0.20.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/websockets@17.4",
+      "name": "websockets",
+      "version": "17.4",
+      "purl": "pkg:pypi/websockets@17.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xxhash@4.1.0",
+      "name": "xxhash",
+      "version": "4.1.0",
+      "purl": "pkg:pypi/xxhash@4.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/zstandard@0.26.0",
+      "name": "zstandard",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/zstandard@0.26.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:uso",
+          "value": "operación"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "modelo:qwen3-1.7b-int4-ov",
+      "name": "Qwen3-1.7B (INT4, OpenVINO IR)",
+      "version": "convertido 2026-12-13",
+      "supplier": {
+        "name": "Qwen (pesos originales)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://huggingface.co/Qwen/Qwen3-1.7B"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "166e4818953ad1e065a535a8c7b08e19cec4d94d15480294f235dbcac7d7e40c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aeroevidencia:sha256:config.json",
+          "value": "f19a4c72e048be229126bcb3271d272f7eb06646c7ad8e75ebb0b56ca64e84e9"
+        },
+        {
+          "name": "aeroevidencia:sha256:generation_config.json",
+          "value": "5d5e4e1a72f813bb8c4dda255d00afafeb3b82eb985de20888458012da721200"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_config.json",
+          "value": "e792ea41a351fa27a89c6b67b357914220ed3e6a310448f1cd2107dc036da87f"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_detokenizer.bin",
+          "value": "ad8a8f099bf691563767350f8a261f80345cf06ebc4b64143afb80c5fc08cb8d"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_detokenizer.xml",
+          "value": "693d5bdbf755e3069cb8599b0389f55b43fd0c63fd5df79c13dde034444c458a"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_model.bin",
+          "value": "166e4818953ad1e065a535a8c7b08e19cec4d94d15480294f235dbcac7d7e40c"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_model.xml",
+          "value": "305971afc0cbf77c72694bb56262cfe64f3bd8728b79c31cb2e26fea8cf74679"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_tokenizer.bin",
+          "value": "cdb928dbc2f10f5d29d6b83230a47c34e5eab6f31ecc795a2068792da51abd5a"
+        },
+        {
+          "name": "aeroevidencia:sha256:openvino_tokenizer.xml",
+          "value": "e5223d4620d2db2a0a49afa194964c419c802b7672b3bea7cfd9ae0631eee110"
+        },
+        {
+          "name": "aeroevidencia:sha256:tokenizer.json",
+          "value": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+        },
+        {
+          "name": "aeroevidencia:sha256:tokenizer_config.json",
+          "value": "1f18fb516a5b9ec1286b09ef8df6cbe736ad8298c77d99953d85f182572b273e"
+        },
+        {
+          "name": "aeroevidencia:conversion",
+          "value": "optimum-cli export openvino --weight-format int4 (82 % int4_asym g128, 18 % int8_asym)"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "archivo:data/expedientes.json",
+      "name": "data/expedientes.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a04bb89685fb2399971745bbe9f257719c3a043825120cde164a95e0e0bbd0f8"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "archivo:data/feriados_mx.json",
+      "name": "data/feriados_mx.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b32635ffe1b498d5090acd68ded365a83e8fba425d4ed20eefd7fcec9c7938b"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "archivo:data/pac01.md",
+      "name": "data/pac01.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3995947cefdeb856d07a6a8658581655344e4b5a0630c516dc1ebc8e288fcafe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:config/ajustes.json",
+      "name": "config/ajustes.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9a2d677045a6f6867353ff55ed324aa708c68fd15ef817e14c0a9c361056a531"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:config/politica.json",
+      "name": "config/politica.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4daf85f2e9d2d481a7ffde82d0a0f285201c5c0545affa16ac81493aa0f4bf3b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:config/politica.lock",
+      "name": "config/politica.lock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9c93590c0e137bae11e8fe2122df350aae304735609265c25f72f8d54ba2af07"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/agente.py",
+      "name": "src/agente.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b60c9046e6739b63e3e9b7189c58014fa4b43e530d0bfd7c189c3c7fc6a35bbf"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/auditoria.py",
+      "name": "src/auditoria.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ba363451bc1211e4f408e1938f0b24c6161dcc3e1915507f5eba698881201ebf"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/herramientas.py",
+      "name": "src/herramientas.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2baabf02eccdbeca253210f5e7d34f8b080001b9c408a2f0e8d422ac8aed5382"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/llm_local.py",
+      "name": "src/llm_local.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d6c45097860307bb7097071b2f1ce5971dce3bf7f1a0bd7ef1d240b7d169278b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/main.py",
+      "name": "src/main.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00292a90f832a0b9d4bd9899901d3c07308505178c0a8daffd84d6767ae17250"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/politica.py",
+      "name": "src/politica.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5becb18ac4424d2db1cc206cc1eb361aa50553f4e787358b905b898b0f04e6f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/pruebas.py",
+      "name": "src/pruebas.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9311f857ed1a5ad97bb463ef3a24232632b20f1c53043ea66657384b5e936728"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "archivo:src/red.py",
+      "name": "src/red.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff0775c2ebf3631f9a5c5220887cb246d97f95fb93d6b6de683b4b2e075998ed"
+        }
+      ]
+    }
+  ]
+}

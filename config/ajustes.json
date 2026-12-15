@@ -1,0 +1,8 @@
+{
+  "_nota": "AJUSTES MODIFICABLES. Se validan al arrancar contra los rangos de config/politica.json (ajustes_permitidos); un valor fuera de rango detiene el arranque.",
+  "modelo_dir": "models/qwen3-1.7b-int4-ov",
+  "dispositivo": "GPU",
+  "max_new_tokens": 160,
+  "cache_dir": "ov_cache",
+  "bitacora": "logs/auditoria.jsonl"
+}

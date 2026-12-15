@@ -1,0 +1,10 @@
+# Ejecución del agente (Python 3.14 probado en Windows 11). Versiones fijadas el 13-dic-2026.
+openvino==2026.5.1
+openvino-genai==2026.5.1.0
+openvino-tokenizers==2026.5.1.0
+langgraph==1.2.24
+python-dotenv==1.2.4
+huggingface_hub==1.33.0
+psutil==7.2.2
+# Windows no trae la base de zonas horarias que usa zoneinfo (America/Mexico_City)
+tzdata==2026.6

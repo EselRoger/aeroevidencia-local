@@ -1,0 +1,6 @@
+# AeroEvidencia local NO usa llaves ni servicios en la nube: este archivo solo fija el modo sin conexión.
+# Cópialo a .env (copy env_example .env). El .env no se sube a GitHub.
+HF_HUB_OFFLINE=1
+TRANSFORMERS_OFFLINE=1
+# Ruta opcional a otro archivo de ajustes (debe respetar los rangos de config/politica.json)
+# AEROEVIDENCIA_AJUSTES=config/ajustes.json

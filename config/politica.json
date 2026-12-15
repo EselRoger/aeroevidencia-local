@@ -1,0 +1,37 @@
+{
+  "_nota": "POLÍTICA BLOQUEADA. No se puede cambiar mientras el agente corre: al arrancar se compara su SHA-256 con config/politica.lock y, si no coincide, el agente no arranca. Cambiarla es una decisión de gobierno: se edita, se revisa y se vuelve a sellar con scripts/sellar_politica.py.",
+  "version": "1.0",
+  "herramientas": {
+    "listar_expedientes_en_revision": 1,
+    "consultar_expediente": 1,
+    "leer_evidencia": 1,
+    "validar_evidencias": 1,
+    "buscar_procedimiento": 1,
+    "fecha_limite_respuesta": 1,
+    "solicitar_informacion": 2,
+    "registrar_dictamen": 3
+  },
+  "nivel_aprobacion_humana": 3,
+  "limites_por_solicitud": {
+    "listar_expedientes_en_revision": 1,
+    "consultar_expediente": 2,
+    "leer_evidencia": 5,
+    "validar_evidencias": 2,
+    "buscar_procedimiento": 3,
+    "fecha_limite_respuesta": 1,
+    "solicitar_informacion": 1,
+    "registrar_dictamen": 1
+  },
+  "dictamen_lo_calcula": "codigo (validar_evidencias, PAC-01 apartado 6)",
+  "mensaje_con_plantilla": true,
+  "red": {
+    "salida_permitida": [],
+    "solo_loopback": true
+  },
+  "enmascarar": ["telefono", "licencia", "correo"],
+  "ajustes_permitidos": {
+    "dispositivo": ["GPU", "CPU"],
+    "max_new_tokens": [64, 256],
+    "modelos_permitidos": ["models/qwen3-1.7b-int4-ov", "models/qwen3-1.7b-int8-ov"]
+  }
+}
