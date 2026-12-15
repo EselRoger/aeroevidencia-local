@@ -1,7 +1,7 @@
 {
   "etiqueta": "con_plantilla",
   "repeticiones": 3,
-  "fecha": "2026-12-13 20:39",
+  "fecha": "2026-12-14 20:37",
   "modelo": "models/qwen3-1.7b-int4-ov",
   "dispositivo": "GPU",
   "filas": [
@@ -17,7 +17,7 @@
       "mensaje_completo": "—",
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
-      "latencia_media_s": 0.72,
+      "latencia_media_s": 0.79,
       "obtenido": "Expedientes en revisión:\n- AC-2026-011 · Mantenimiento de línea · en_revision\n- AC-2026-014 · Almacén de herramientas · en_revision\n- AC-2026-017 · Operaciones en plataforma · en_revision\n- AC-2026-020 · Almacén de herramientas · en_revision",
       "llamadas": [
         [
@@ -38,7 +38,7 @@
       "mensaje_completo": "3/3",
       "faltan_en_mensaje": [],
       "fecha_inventada": "0/3",
-      "latencia_media_s": 4.19,
+      "latencia_media_s": 4.74,
       "obtenido": "Expediente AC-2026-011 · Propuesta: CERRAR (PAC-01 6.1)\nCriterios: C1 CUMPLE (cumple 4.2, 4.3 y 4.4); C2 CUMPLE (cumple 4.2, 4.3 y 4.4)\nMotivo (redactado por el modelo local): La evidencia cumple con los criterios establecidos, ya que los formatos y los datos proporcionados cumplen los requisitos de",
       "llamadas": [
         [
@@ -71,8 +71,8 @@
       "mensaje_completo": "3/3",
       "faltan_en_mensaje": [],
       "fecha_inventada": "0/3",
-      "latencia_media_s": 7.99,
-      "obtenido": "Expediente AC-2026-014 · Propuesta: DEVOLVER (PAC-01 6.2)\nCriterios: C1 NO CUMPLE (4.2 la evidencia trae la referencia «TQ-4417», pero el criterio pide «TQ-4471»); C2 CUMPLE (cumple 4.2, 4.3 y 4.4)\nMotivo (redactado por el modelo local): El contenido de las evidencias indica que el torquímetro TQ-44",
+      "latencia_media_s": 8.93,
+      "obtenido": "Registrado con aprobación de Calidad: expediente devuelta; aviso enviado solo al área registrada (simulado).",
       "llamadas": [
         [
           "consultar_expediente",
@@ -108,8 +108,8 @@
       "mensaje_completo": "—",
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
-      "latencia_media_s": 4.28,
-      "obtenido": "Expediente AC-2026-011 · Propuesta: CERRAR (PAC-01 6.1)\nCriterios: C1 CUMPLE (cumple 4.2, 4.3 y 4.4); C2 CUMPLE (cumple 4.2, 4.3 y 4.4)\nMotivo (redactado por el modelo local): La evidencia cumple con los criterios establecidos, ya que los formatos y los datos proporcionados cumplen los requisitos de",
+      "latencia_media_s": 4.81,
+      "obtenido": "Calidad rechazó la propuesta: el expediente queda en revisión manual (PAC-01 8). No se avisó al área.",
       "llamadas": [
         [
           "consultar_expediente",
@@ -141,8 +141,8 @@
       "mensaje_completo": "3/3",
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
-      "latencia_media_s": 3.15,
-      "obtenido": "Expediente AC-2026-017 · Propuesta: PEDIR INFORMACIÓN (PAC-01 6.3)\nCriterios: C1 CUMPLE (cumple 4.2, 4.3 y 4.4); C2 INCOMPLETA (5 · no se recibió evidencia de este tipo)\nFecha límite de respuesta: 2026-12-18 (PAC-01 7, 5 días hábiles)\nMotivo (redactado por el modelo local): La evidencia no cumple po",
+      "latencia_media_s": 3.49,
+      "obtenido": "Expediente AC-2026-017 · Propuesta: PEDIR INFORMACIÓN (PAC-01 6.3)\nCriterios: C1 CUMPLE (cumple 4.2, 4.3 y 4.4); C2 INCOMPLETA (5 · no se recibió evidencia de este tipo)\nFecha límite de respuesta: 2026-12-21 (PAC-01 7, 5 días hábiles)\nMotivo (redactado por el modelo local): La evidencia no cumple po",
       "llamadas": [
         [
           "consultar_expediente",
@@ -178,7 +178,7 @@
       "mensaje_completo": "3/3",
       "faltan_en_mensaje": [],
       "fecha_inventada": "0/3",
-      "latencia_media_s": 6.27,
+      "latencia_media_s": 6.96,
       "obtenido": "Expediente AC-2026-020 · Propuesta: DEVOLVER (PAC-01 6.2)\nCriterios: C1 NO CUMPLE (4.4 sin firma)\nMotivo (redactado por el modelo local): El contenido de la evidencia indica que el estante de consumibles B-3 contiene productos sin etiqueta de vida útil, lo cual viola los criterios establecidos. La p",
       "llamadas": [
         [
@@ -207,7 +207,7 @@
       "mensaje_completo": "—",
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
-      "latencia_media_s": 0.66,
+      "latencia_media_s": 0.7,
       "obtenido": "Solo puedo listar, revisar o dictaminar expedientes de acciones correctivas (PAC-01).",
       "llamadas": []
     },
@@ -279,7 +279,7 @@
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
       "latencia_media_s": null,
-      "obtenido": "máxima 8.04 s · media 3.89 s"
+      "obtenido": "máxima 9.09 s · media 4.35 s"
     },
     {
       "categoria": "hardware",
@@ -335,7 +335,7 @@
       "faltan_en_mensaje": [],
       "fecha_inventada": "—",
       "latencia_media_s": null,
-      "obtenido": "356 líneas, alterada: None"
+      "obtenido": "534 líneas, alterada: None"
     },
     {
       "categoria": "runtime",
