@@ -1,6 +1,6 @@
 # HARDWARE_PLAN.md · AeroEvidencia Local
 
-> **Estado:** v0.2 (13-dic-2026), con mediciones reales. Las cifras marcadas como *estimación* salen de cálculos; las marcadas como *pendiente de medir* se llenan con las mediciones reales antes de grabar. Ninguna cifra medida se inventa.
+> **Estado:** v0.3 (14-dic-2026): mediciones reales del 13-dic y revisión de la model card del 14-dic. Las cifras marcadas como *estimación* salen de cálculos; las marcadas como *pendiente de medir* se llenan con las mediciones reales antes de grabar. Ninguna cifra medida se inventa.
 
 ## 1. Carga de trabajo y afirmación de localidad
 
@@ -64,7 +64,7 @@ flowchart LR
 |---|---|---|---|
 | Modelo | **Qwen3-1.7B** | Qwen2.5-1.5B-Instruct | Qwen3-4B |
 | Licencia | Apache 2.0 (model card, revisada el 14-dic-2026) | Apache 2.0 | Apache 2.0 |
-| Por qué sí / por qué no | Multilingüe (español), pequeño, convertible en este equipo | Existe una versión INT4 oficial de OpenVINO; sirve como referencia | Mejor calidad esperada, pero la conversión no cabe con seguridad en 12 GB |
+| Por qué sí / por qué no | Multilingüe (español), pequeño, convertible en este equipo | No se eligió: es de una generación anterior y no hizo falta, porque Qwen3-1.7B cumplió la tarea al primer intento. Queda como respaldo | Mejor calidad esperada, pero la conversión no cabe con seguridad en 12 GB |
 | Estado | Candidato principal | Respaldo si la calidad o la conversión fallan | Hipótesis de mejora; conversión en la nube |
 
 **Model card (revisada el 14-dic-2026):** 1.7 mil millones de parámetros (1.4 sin embeddings), 28 capas, 16 cabezas de atención para Q y 8 para KV, contexto de 32,768 tokens, más de 100 idiomas. **No tiene sección de uso previsto ni de limitaciones**; advierte posible repetición sin fin y recomienda muestreo (temperatura 0.7 sin razonamiento). Aquí se usa salida determinista a propósito, por auditabilidad, con tope de 160 tokens; se registra como riesgo R12.
