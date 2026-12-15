@@ -43,6 +43,13 @@ optimum-cli export openvino --model models\qwen3-1.7b-original --task text-gener
 ```
 Resultado medido: 3,890 MB → 1,017 MB (26 % del original) en 2 min 42 s. Detalles en `HARDWARE_PLAN.md`.
 
+Si ya convertiste el modelo en otra carpeta del mismo equipo (por ejemplo, al instalar desde el paquete verificado en una carpeta limpia), no hace falta repetir la descarga: copia `models\` y, si existe, `ov_cache\` (ajusta la ruta de origen):
+```powershell
+robocopy $HOME\aeroevidencia-local\models models /E
+robocopy $HOME\aeroevidencia-local\ov_cache ov_cache /E
+```
+Instalación limpia medida desde el paquete verificado (con la caché de pip y el modelo ya convertido): 2 min 11 s.
+
 ## Arranque
 ```powershell
 python src\main.py
