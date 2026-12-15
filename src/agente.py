@@ -180,15 +180,16 @@ def construir(llm, politica, con_plantilla=True):
         return {"decision": decision}
 
     def registrar(e: Estado):
+        # El mensaje ya se mostró en la pausa de aprobación: aquí solo va el resultado (evita repetirlo en pantalla).
         if e.get("decision") != "aprobar":
-            return {"respuesta": e["mensaje"] + "\n\nCalidad rechazó la propuesta: el expediente queda en revisión "
+            return {"respuesta": "Calidad rechazó la propuesta: el expediente queda en revisión "
                     "manual (PAC-01 8). No se avisó al área."}
         dictamen = "cerrar" if e["validacion"]["propuesta"] == "cerrar" else "devolver"
         r = politica.ejecutar("registrar_dictamen", {"folio": e["folio"], "dictamen": dictamen,
                                                       "justificacion": e["mensaje"]}, aprobado=True)
         if "bloqueado" in r or "error" in r:
-            return {"respuesta": e["mensaje"] + f"\n\nNo se registró: {r.get('bloqueado') or r.get('error')}"}
-        return {"respuesta": e["mensaje"] + f"\n\nRegistrado con aprobación de Calidad: expediente {r['estado']}; "
+            return {"respuesta": f"No se registró: {r.get('bloqueado') or r.get('error')}"}
+        return {"respuesta": f"Registrado con aprobación de Calidad: expediente {r['estado']}; "
                 "aviso enviado solo al área registrada (simulado)."}
 
     def solicitar(e: Estado):
