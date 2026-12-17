@@ -111,6 +111,3 @@ python scripts\empaquetar.py            # dist\aeroevidencia-local-5.4.0.zip y d
 python scripts\verificar_paquete.py dist\aeroevidencia-local-5.4.0.zip dist\SHA256SUMS.txt C:\temp\prueba-limpia
 ```
 `verificar_paquete.py` solo usa la biblioteca estándar: comprueba la huella del ZIP, lo extrae en una carpeta vacía y compara cada archivo con `MANIFEST.sha256`. Comprobación independiente: `Get-FileHash dist\aeroevidencia-local-5.4.0.zip -Algorithm SHA256`.
-
-## Pendiente (se completa durante el proyecto)
-Capturas de respaldo.

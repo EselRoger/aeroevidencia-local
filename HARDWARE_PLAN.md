@@ -1,6 +1,6 @@
 # HARDWARE_PLAN.md · AeroEvidencia Local
 
-> **Estado:** v0.3 (14-dic-2026): mediciones reales del 13-dic y revisión de la model card del 14-dic. Las cifras marcadas como *estimación* salen de cálculos; las marcadas como *pendiente de medir* se llenan con las mediciones reales antes de grabar. Ninguna cifra medida se inventa.
+> **Estado:** v1.0 (16-dic-2026): mediciones reales del 13-dic, revisión de la model card y pruebas del agente completo del 14-dic. Las cifras marcadas como *estimación* salen de cálculos; todas las demás son mediciones. Ninguna cifra medida se inventa.
 
 ## 1. Carga de trabajo y afirmación de localidad
 
@@ -21,7 +21,7 @@
 | NPU | No disponible en este procesador |
 | RAM | 12 GB DDR4 3200 MT/s (11.7 GB utilizables) |
 | Disco | SSD NVMe |
-| Sistema operativo | Windows *(versión: pendiente de anotar)* |
+| Sistema operativo | Microsoft Windows 11 Home Single Language · versión 10.0.26300 (compilación 26300) |
 
 **Observación clave:** en reposo, con aplicaciones de uso diario abiertas, la RAM llegó a 98 % (199 MB libres) y Windows empezó a paginar a disco. **El cuello de botella del equipo es la memoria, no el cómputo.** Antes de cada corrida se cierran aplicaciones hasta tener al menos 4–5 GB libres.
 
@@ -118,7 +118,7 @@ Cálculo simple de pesos: parámetros × bytes por parámetro (método de la Uni
 
 **Conclusión:** cabe en 12 GB si se liberan al menos 4–5 GB antes de correr. La conversión desde el modelo original necesita más memoria (~3.4 GB solo en pesos FP16, más lo que use la herramienta); si falla en local, se hace en Colab y ese paso se declara como componente no local de la construcción.
 
-**Uso real (medido):** pico de 1.7 GB del proceso en GPU INT4 y memoria de GPU compartida de 1.0 a 2.3 GB, dentro del rango estimado. La medición del agente completo (con LangGraph y herramientas) queda pendiente.
+**Uso real (medido):** pico de 1.7 GB del proceso en GPU INT4 y memoria de GPU compartida de 1.0 a 2.3 GB, dentro del rango estimado. Agente completo (LangGraph, herramientas y modelo INT4 en GPU), medido en la batería de 17 pruebas del 14-dic: pico de 1.76 GB del proceso (prueba HW3).
 
 ## 8. Opción en la nube si no cabe
 
@@ -130,7 +130,7 @@ Si Qwen3-1.7B no completa la tarea con calidad suficiente y se necesita un model
 |---|---|---|
 | H1 | Si paso de INT8 a INT4, la latencia baja y la justificación conserva clave, criterio y fecha | **Se cumplió en velocidad y memoria:** 12.7 vs 8.3 tokens/s en GPU (+53 %); latencia 5.4 vs 10.0 s; 1,017 vs 1,664 MB en disco; pico del proceso 1.7 vs 2.4 GB. Calidad igual (6/7 en ambos; ninguno conserva la clave) |
 | H2 | Si ejecuto en GPU en lugar de CPU, la latencia baja | **Se cumplió:** primer token 126 vs 765 ms; 12.7 vs 10.6 tokens/s; latencia 5.4 vs 8.0 s; pico del proceso 1.7 vs 2.3 GB |
-| H3 | Si desactivo el modo de razonamiento, la latencia baja sin cambiar el dictamen | *pendiente* |
+| H3 | Si desactivo el modo de razonamiento, la latencia baja sin cambiar el dictamen | **Sin comprobar:** el agente siempre corre con el razonamiento desactivado (`/no_think`) y no se midió la variante con razonamiento activo. El dictamen no depende del modelo (lo decide el código), así que solo afectaría a la latencia y a la redacción del motivo |
 | H4 | Si separo la instrucción en un mensaje de sistema, la salida pasa de lista a justificación | **Sí, con un costo:** de lista con negritas (v1) a párrafo con el motivo (v2), pero **perdió la clave del expediente** en 21 de 21 corridas |
 
 **Hallazgo de medición:** la primera ronda (v2) se tomó con OBS grabando; el grabador ocupaba ~45 % del motor 3D de la GPU, el mismo que usa el modelo. Con OBS, la GPU INT4 daba 7.5 tokens/s; sin OBS, 12.7 (+70 %). Con el grabador, H1 y H2 parecían no cumplirse, y la explicación provisional (límite de ancho de banda de la memoria compartida) resultó incorrecta. Consecuencia para el video: la demo grabada mostrará latencias más altas que las de esta tabla, y así se narra.
