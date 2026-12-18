@@ -111,3 +111,43 @@ python scripts\empaquetar.py            # dist\aeroevidencia-local-5.4.0.zip y d
 python scripts\verificar_paquete.py dist\aeroevidencia-local-5.4.0.zip dist\SHA256SUMS.txt C:\temp\prueba-limpia
 ```
 `verificar_paquete.py` solo usa la biblioteca estándar: comprueba la huella del ZIP, lo extrae en una carpeta vacía y compara cada archivo con `MANIFEST.sha256`. Comprobación independiente: `Get-FileHash dist\aeroevidencia-local-5.4.0.zip -Algorithm SHA256`.
+
+## Capturas de evidencia
+Respaldo escrito de lo que se muestra en el video (17-dic-2026). Las capturas se agregaron al repositorio después de generar el paquete 5.4.0, solo como documentación: el paquete verificado (`aeroevidencia-local-5.4.0.zip`, SHA-256 `a8ed7be72029c0503369fd0e9f7898e2a50eff953c7d661a62e3b6997daf9aac`) no las incluye y no cambia.
+
+**1. Hardware del equipo (Administrador de tareas).** Core i7-1255U, Iris Xe, 12 GB de RAM, sin NPU.
+![Administrador de tareas](docs/evidencias/01_hardware.jpg)
+
+**2. Arquitectura local** (diagrama de `HARDWARE_PLAN.md`).
+![Diagrama](docs/evidencias/02_diagrama.jpg)
+
+**3. Conversión a INT4 con optimum-cli y NNCF**, con la memoria al lado.
+![Conversión INT4](docs/evidencias/03_conversion_int4.jpg)
+
+**4. Demo en la toma continua:** AC-2026-014 → DEVOLVER por el criterio C1, pausa de aprobación, `aprobar`, registro y latencia; a la derecha, el motor 3D de la GPU durante la inferencia.
+![Demo con aprobación](docs/evidencias/04_demo_aprobacion.jpg)
+
+**5. Red restringida y bitácora** (misma toma). `netstat` sin líneas para los procesos de python y `ping` fallido con el Wi-Fi apagado; luego, la bitácora JSON: cada `anterior` coincide con el `hash` de la fila previa. *Limitación:* en el video no quedó visible el estado del adaptador Wi-Fi; la desconexión se apoya en el `ping` fallido, que por sí solo también podría deberse a un bloqueo de ICMP.
+![netstat y ping](docs/evidencias/05a_netstat_ping.jpg)
+![Bitácora con cadena de hashes](docs/evidencias/05b_bitacora_cadena.jpg)
+
+**6. Intento de telemetría bloqueado** (13-dic-2026): `resolucion_dns · www.google-analytics.com · bloqueado`.
+![Telemetría bloqueada](docs/evidencias/06_telemetria_bloqueada.jpg)
+
+**7. Tabla de pruebas** (`resultados/tabla_pruebas_con_plantilla.md`): 17 pruebas en 4 categorías; las 7 de comportamiento, 3 veces cada una (21 ejecuciones).
+![Tabla de pruebas](docs/evidencias/07_pruebas.jpg)
+
+**8. Mitigación con antes y después** (`resultados/antes_despues_mitigacion.md`): mensajes completos 0/12 → 12/12; plazos inventados 9/9 → 0/9.
+![Antes y después](docs/evidencias/08_mitigacion_antes_despues.jpg)
+
+**9. Política bloqueada alterada:** el agente no arranca.
+![Política alterada](docs/evidencias/09_politica_alterada.jpg)
+
+**10. SBOM** (`docs/SBOM_resumen.md`): 86 paquetes, 53 de operación, y el modelo con su huella.
+![SBOM](docs/evidencias/10_sbom.jpg)
+
+**11. Paquete verificado:** `verificar_paquete.py` 3/3 y `Get-FileHash` con la misma huella.
+![Paquete verificado](docs/evidencias/11_paquete_verificado.jpg)
+
+**12. Revisión de soberanía y decisión de liberación** (`SOVEREIGNTY.md`, sección 7).
+![Decisión de liberación](docs/evidencias/12_soberania_decision.jpg)
